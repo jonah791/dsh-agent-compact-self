@@ -16,7 +16,7 @@
     "lib",
     "README.md"
   ],
-  "license": "MIT",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "allowScripts": [],
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",

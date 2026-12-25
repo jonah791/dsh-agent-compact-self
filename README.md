@@ -32,4 +32,4 @@ agent 在判断上下文压力需要压缩时，自主调用 `session_compact`�
 
 ## License
 
-MIT
+PolyForm Noncommercial License 1.0.0
